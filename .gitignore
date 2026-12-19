@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.build/
+.compile-*/
+candidate/
+*.log
+*.zip
+.DS_Store
+.env
+.env.*
+*.pem
+*.key

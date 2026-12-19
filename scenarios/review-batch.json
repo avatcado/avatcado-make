@@ -1,0 +1,38 @@
+{
+  "name": "Separate registration decisions from lookup errors",
+  "flow": [
+    {
+      "id": 1,
+      "module": "avatcado:batchValidateVatNumbers",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "vatNumbers": ["DE111111111", "DE000000000", "DE999999999", "DE111111111"],
+        "limit": 50
+      },
+      "metadata": {
+        "designer": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "version": 1,
+    "scenario": {
+      "roundtrips": 1,
+      "maxErrors": 3,
+      "autoCommit": true,
+      "autoCommitTriggerLast": true,
+      "sequential": false,
+      "confidential": true,
+      "dataloss": false,
+      "dlq": false,
+      "freshVariables": false
+    },
+    "designer": {
+      "orphans": []
+    }
+  }
+}

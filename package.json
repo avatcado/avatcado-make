@@ -1,0 +1,36 @@
+{
+  "name": "@avatcado/make",
+  "description": "Avatcado VAT, GST, EORI and webhook modules for Make",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "author": {
+    "name": "Remco de Jongh",
+    "email": "hello@avatcado.com",
+    "url": "https://www.avatcado.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/avatcado/avatcado-make.git"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "format": "prettier --write src scripts/*.mjs scripts/*.cjs receiver tests/*.mjs scenarios",
+    "lint": "prettier --check src scripts/*.mjs scripts/*.cjs receiver tests/*.mjs scenarios",
+    "verify:sdk": "node scripts/verify-sdk.mjs",
+    "verify:schema": "node scripts/verify-schema.mjs",
+    "verify:package": "node scripts/verify-package.mjs",
+    "check": "npm run lint && npm run build && npm test && npm run verify:sdk && npm run verify:package"
+  },
+  "devDependencies": {
+    "@makehq/forman-schema": "2.6.0",
+    "@makehq/sdk": "1.23.0",
+    "@resvg/resvg-js": "2.6.2",
+    "ajv": "8.20.0",
+    "prettier": "3.8.3"
+  }
+}

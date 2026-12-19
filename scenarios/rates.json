@@ -1,0 +1,37 @@
+{
+  "name": "List current VAT rates",
+  "flow": [
+    {
+      "id": 1,
+      "module": "avatcado:listVatRates",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "limit": 50
+      },
+      "metadata": {
+        "designer": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "version": 1,
+    "scenario": {
+      "roundtrips": 1,
+      "maxErrors": 3,
+      "autoCommit": true,
+      "autoCommitTriggerLast": true,
+      "sequential": false,
+      "confidential": true,
+      "dataloss": false,
+      "dlq": false,
+      "freshVariables": false
+    },
+    "designer": {
+      "orphans": []
+    }
+  }
+}
