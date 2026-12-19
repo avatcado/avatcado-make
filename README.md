@@ -7,7 +7,7 @@
 
 Check VAT, GST and EORI registrations, look up VAT rates, submit asynchronous checks and inspect webhook deliveries in [Make](https://www.make.com/). The connector uses Make's native JSON and IML sections. You need one Avatcado API key. The 15 modules include 14 dedicated operations and a restricted **Make an API call** module.
 
-This is a **private app source candidate**. Its definitions and scenario examples have been tested offline. Installation in a Make organization, hosted scenario runs, submission and directory approval are still pending.
+This repository contains the sources for a **private Make app**. Its definitions and scenario examples have been tested offline. Installation in a Make organization, hosted scenario runs, submission and directory approval are still pending.
 
 ## Start with a test registration
 

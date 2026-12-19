@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.1.0
+
 - Added 14 native Avatcado operations and a restricted custom API call for Make.
 - Added an API-key connection, explicit registration outcomes, per-item bulk results and cursor pagination.
 - Added seven example blueprints and a raw-body verification helper for trusted receivers.
