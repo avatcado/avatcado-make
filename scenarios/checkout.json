@@ -1,0 +1,37 @@
+{
+  "name": "Review a checkout VAT number",
+  "flow": [
+    {
+      "id": 1,
+      "module": "avatcado:validateVatNumber",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "vatNumber": "DE111111111"
+      },
+      "metadata": {
+        "designer": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "version": 1,
+    "scenario": {
+      "roundtrips": 1,
+      "maxErrors": 3,
+      "autoCommit": true,
+      "autoCommitTriggerLast": true,
+      "sequential": false,
+      "confidential": true,
+      "dataloss": false,
+      "dlq": false,
+      "freshVariables": false
+    },
+    "designer": {
+      "orphans": []
+    }
+  }
+}
