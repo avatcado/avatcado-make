@@ -1,5 +1,7 @@
 # Avatcado for Make
 
+<img src="https://www.avatcado.com/logo-512.png" width="64" height="64" alt="" />
+
 [![CI](https://github.com/avatcado/avatcado-make/actions/workflows/ci.yml/badge.svg)](https://github.com/avatcado/avatcado-make/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-MIT-2F6440)](LICENSE)
 
